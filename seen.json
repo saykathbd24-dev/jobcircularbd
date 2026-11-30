@@ -529,7 +529,76 @@
   "teletalk | 627 | 15502",
   "teletalk | 627 | 15508",
   "teletalk | 761 | 15500",
-  "teletalk | 761 | 15501"
+  "teletalk | 761 | 15501",
+  "teletalk | 1183 | 15576",
+  "teletalk | 1183 | 15578",
+  "teletalk | 1183 | 15579",
+  "teletalk | 1183 | 15580",
+  "teletalk | 1183 | 15581",
+  "teletalk | 1183 | 15582",
+  "teletalk | 1183 | 15577",
+  "teletalk | 1019 | 15516",
+  "teletalk | 1019 | 15519",
+  "teletalk | 1019 | 15520",
+  "teletalk | 1019 | 15521",
+  "teletalk | 1019 | 15523",
+  "teletalk | 1019 | 15524",
+  "teletalk | 1019 | 15525",
+  "teletalk | 1019 | 15526",
+  "teletalk | 1019 | 15527",
+  "teletalk | 1019 | 15530",
+  "teletalk | 1019 | 15532",
+  "teletalk | 1019 | 15534",
+  "teletalk | 1019 | 15535",
+  "teletalk | 1019 | 15538",
+  "teletalk | 1019 | 15540",
+  "teletalk | 1019 | 15541",
+  "teletalk | 1019 | 15542",
+  "teletalk | 1019 | 15543",
+  "teletalk | 1019 | 15545",
+  "teletalk | 1019 | 15546",
+  "teletalk | 1019 | 15547",
+  "teletalk | 1019 | 15550",
+  "teletalk | 1019 | 15553",
+  "teletalk | 1019 | 15554",
+  "teletalk | 1019 | 15556",
+  "teletalk | 1019 | 15557",
+  "teletalk | 1019 | 15560",
+  "teletalk | 1019 | 15561",
+  "teletalk | 1019 | 15562",
+  "teletalk | 1019 | 15564",
+  "teletalk | 1019 | 15565",
+  "teletalk | 1019 | 15566",
+  "teletalk | 1019 | 15567",
+  "teletalk | 1019 | 15568",
+  "teletalk | 1019 | 15569",
+  "teletalk | 1019 | 15570",
+  "teletalk | 1019 | 15552",
+  "teletalk | 1019 | 15572",
+  "teletalk | 1019 | 15551",
+  "teletalk | 1019 | 15548",
+  "teletalk | 1019 | 15575",
+  "teletalk | 1019 | 15558",
+  "teletalk | 1019 | 15559",
+  "teletalk | 1019 | 15555",
+  "teletalk | 1019 | 15522",
+  "teletalk | 1019 | 15528",
+  "teletalk | 1019 | 15539",
+  "teletalk | 1019 | 15549",
+  "teletalk | 1019 | 15563",
+  "teletalk | 1019 | 15529",
+  "teletalk | 1019 | 15571",
+  "teletalk | 1019 | 15544",
+  "teletalk | 1019 | 15517",
+  "teletalk | 1019 | 15574",
+  "teletalk | 1019 | 15533",
+  "teletalk | 1019 | 15537",
+  "teletalk | 1019 | 15531",
+  "teletalk | 1019 | 15514",
+  "teletalk | 1019 | 15536",
+  "teletalk | 1019 | 15573",
+  "teletalk | 1019 | 15518",
+  "teletalk | 1019 | 15515"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -833,6 +902,254 @@
   "15501": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796004586067.pdf",
    "apply": "https://tax9.teletalk.com.bd/"
+  },
+  "15516": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796020063222.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15519": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796020464432.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15520": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796020542703.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15521": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796020629588.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15523": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796022865756.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15524": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796022944406.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15525": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796023027789.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15526": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024152636.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15527": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024221909.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15530": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024438971.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15532": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024585701.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15534": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024743697.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15535": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024822955.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15538": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796025079744.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15540": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796025238800.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15541": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796025313266.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15542": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796025414470.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15543": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796025485987.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15545": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796025616814.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15546": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796025693004.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15547": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027146665.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15550": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027494192.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15553": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027746154.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15554": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027823257.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15556": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027965012.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15557": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028040303.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15560": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028253649.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15561": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028320437.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15562": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028395176.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15564": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028536307.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15565": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028605821.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15566": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028676085.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15567": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028748393.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15568": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028810495.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15569": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028874384.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15570": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028943633.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15552": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027676556.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15572": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796029089744.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15551": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027562794.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15548": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027236545.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15575": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796029293217.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15558": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028118434.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15559": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028186650.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15555": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027893965.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15522": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796020709231.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15528": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024294490.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15539": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796025162078.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15549": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796027299257.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15563": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796028467179.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15529": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024363780.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15571": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796029018754.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15544": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796025552484.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15517": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796020142133.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15574": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796029226495.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15533": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024673612.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15537": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796025005295.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15531": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024512425.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15514": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796019904969.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15536": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796024925342.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15573": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796029157852.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15518": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796020382659.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15515": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796019989706.pdf",
+   "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
   }
  }
 }
