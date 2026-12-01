@@ -598,7 +598,28 @@
   "teletalk | 1019 | 15536",
   "teletalk | 1019 | 15573",
   "teletalk | 1019 | 15518",
-  "teletalk | 1019 | 15515"
+  "teletalk | 1019 | 15515",
+  "teletalk | 937 | 15600",
+  "teletalk | 937 | 15601",
+  "teletalk | 937 | 15598",
+  "teletalk | 937 | 15597",
+  "teletalk | 937 | 15603",
+  "teletalk | 937 | 15596",
+  "teletalk | 937 | 15602",
+  "teletalk | 937 | 15599",
+  "teletalk | 1184 | 15583",
+  "teletalk | 1184 | 15584",
+  "teletalk | 1184 | 15587",
+  "teletalk | 1184 | 15588",
+  "teletalk | 1184 | 15589",
+  "teletalk | 1184 | 15590",
+  "teletalk | 1184 | 15591",
+  "teletalk | 1184 | 15592",
+  "teletalk | 1184 | 15586",
+  "teletalk | 1184 | 15594",
+  "teletalk | 1184 | 15595",
+  "teletalk | 1184 | 15585",
+  "teletalk | 1184 | 15593"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -610,12 +631,12 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/AOHLWLYG4RDJDF5OBHKV"
  ],
  "_daily": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "counts": {
-   "Live Jobs": 390,
-   "Posted Today": 82,
-   "Deadline Today": 64,
-   "Expires in 3 days": 109
+   "Live Jobs": 422,
+   "Posted Today": 96,
+   "Deadline Today": 0,
+   "Expires in 3 days": 54
   }
  },
  "_teletalk_links": {
@@ -1150,6 +1171,90 @@
   "15515": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796019989706.pdf",
    "apply": "https://biam.teletalk.com.bd/biam2026/index.php"
+  },
+  "15600": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796094063345.pdf",
+   "apply": "http://dcctg.teletalk.com.bd/"
+  },
+  "15601": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796094130075.pdf",
+   "apply": "http://dcctg.teletalk.com.bd/"
+  },
+  "15598": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796093922419.pdf",
+   "apply": "http://dcctg.teletalk.com.bd/"
+  },
+  "15597": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796093774458.pdf",
+   "apply": "http://dcctg.teletalk.com.bd/"
+  },
+  "15603": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796094273608.pdf",
+   "apply": "http://dcctg.teletalk.com.bd/"
+  },
+  "15596": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796093703036.pdf",
+   "apply": "http://dcctg.teletalk.com.bd/"
+  },
+  "15602": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796094204974.pdf",
+   "apply": "http://dcctg.teletalk.com.bd/"
+  },
+  "15599": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796093997828.pdf",
+   "apply": "http://dcctg.teletalk.com.bd/"
+  },
+  "15583": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796092531020.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15584": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796092644996.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15587": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796092885968.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15588": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796092957550.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15589": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796093033959.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15590": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796093109787.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15591": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796093177929.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15592": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796093255681.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15586": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796092813036.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15594": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796093397261.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15595": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796093463674.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15585": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796092722650.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
+  },
+  "15593": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796093322983.pdf",
+   "apply": "https://rda.teletalk.com.bd/"
   }
  }
 }
