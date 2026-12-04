@@ -672,12 +672,12 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/AOHLWLYG4RDJDF5OBHKV"
  ],
  "_daily": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "counts": {
-   "Live Jobs": 409,
-   "Posted Today": 17,
-   "Deadline Today": 9,
-   "Expires in 3 days": 17
+   "Live Jobs": 400,
+   "Posted Today": 0,
+   "Deadline Today": 8,
+   "Expires in 3 days": 29
   }
  },
  "_teletalk_links": {
