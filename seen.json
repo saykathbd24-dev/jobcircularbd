@@ -660,7 +660,10 @@
   "teletalk | 1185 | 15633",
   "teletalk | 1185 | 15623",
   "teletalk | 1185 | 15635",
-  "teletalk | 1185 | 15621"
+  "teletalk | 1185 | 15621",
+  "teletalk | 470 | 15646",
+  "teletalk | 470 | 15645",
+  "teletalk | 470 | 15647"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -1356,6 +1359,18 @@
   "15638": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796281096476.pdf",
    "apply": "http://dcfeni.teletalk.com.bd/dcfeni202608/"
+  },
+  "15646": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796552359594.pdf",
+   "apply": "https://dcrajshahi.teletalk.com.bd/"
+  },
+  "15645": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796552296270.pdf",
+   "apply": "https://dcrajshahi.teletalk.com.bd/"
+  },
+  "15647": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796552421934.pdf",
+   "apply": "https://dcrajshahi.teletalk.com.bd/"
   }
  }
 }
