@@ -663,7 +663,13 @@
   "teletalk | 1185 | 15621",
   "teletalk | 470 | 15646",
   "teletalk | 470 | 15645",
-  "teletalk | 470 | 15647"
+  "teletalk | 470 | 15647",
+  "teletalk | 544 | 15648",
+  "teletalk | 544 | 15650",
+  "teletalk | 544 | 15649",
+  "teletalk | 544 | 15653",
+  "teletalk | 544 | 15652",
+  "teletalk | 544 | 15651"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -675,12 +681,12 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/AOHLWLYG4RDJDF5OBHKV"
  ],
  "_daily": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "counts": {
-   "Live Jobs": 373,
-   "Posted Today": 0,
-   "Deadline Today": 14,
-   "Expires in 3 days": 23
+   "Live Jobs": 369,
+   "Posted Today": 10,
+   "Deadline Today": 5,
+   "Expires in 3 days": 71
   }
  },
  "_teletalk_links": {
