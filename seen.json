@@ -669,7 +669,16 @@
   "teletalk | 544 | 15649",
   "teletalk | 544 | 15653",
   "teletalk | 544 | 15652",
-  "teletalk | 544 | 15651"
+  "teletalk | 544 | 15651",
+  "teletalk | 1142 | 15662",
+  "teletalk | 1187 | 15661",
+  "teletalk | 559 | 15656",
+  "teletalk | 559 | 15659",
+  "teletalk | 559 | 15660",
+  "teletalk | 559 | 15658",
+  "teletalk | 559 | 15657",
+  "teletalk | 1186 | 15654",
+  "teletalk | 1186 | 15655"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -1377,6 +1386,38 @@
   "15647": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796552421934.pdf",
    "apply": "https://dcrajshahi.teletalk.com.bd/"
+  },
+  "15662": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796727227904.pdf",
+   "apply": "https://baccp.teletalk.com.bd/baccp202610/"
+  },
+  "15656": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796717269352.pdf",
+   "apply": "https://dcnarail.teletalk.com.bd/dcnarail202611/"
+  },
+  "15659": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796717711074.pdf",
+   "apply": "https://dcnarail.teletalk.com.bd/"
+  },
+  "15660": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796717830796.pdf",
+   "apply": "https://dcnarail.teletalk.com.bd/"
+  },
+  "15658": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796717611654.pdf",
+   "apply": "https://dcnarail.teletalk.com.bd/"
+  },
+  "15657": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796717486175.pdf",
+   "apply": "https://dcnarail.teletalk.com.bd/"
+  },
+  "15654": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796710485989.pdf",
+   "apply": "https://rrfrangpur.teletalk.com.bd/rrfrang2026/"
+  },
+  "15655": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796710558414.pdf",
+   "apply": "https://rrfrangpur.teletalk.com.bd/rrfrang2026/"
   }
  }
 }
