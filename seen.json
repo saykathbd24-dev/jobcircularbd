@@ -678,7 +678,16 @@
   "teletalk | 559 | 15658",
   "teletalk | 559 | 15657",
   "teletalk | 1186 | 15654",
-  "teletalk | 1186 | 15655"
+  "teletalk | 1186 | 15655",
+  "teletalk | 414 | 15667",
+  "teletalk | 414 | 15670",
+  "teletalk | 414 | 15671",
+  "teletalk | 414 | 15668",
+  "teletalk | 414 | 15669",
+  "teletalk | 414 | 15666",
+  "teletalk | 848 | 15664",
+  "teletalk | 848 | 15665",
+  "teletalk | 382 | 15663"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -1418,6 +1427,30 @@
   "15655": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796710558414.pdf",
    "apply": "https://rrfrangpur.teletalk.com.bd/rrfrang2026/"
+  },
+  "15667": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796799884651.pdf",
+   "apply": "https://tax8.teletalk.com.bd/"
+  },
+  "15670": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796800084350.pdf",
+   "apply": "https://tax8.teletalk.com.bd/"
+  },
+  "15671": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796800142854.pdf",
+   "apply": "https://tax8.teletalk.com.bd/"
+  },
+  "15668": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796799948477.pdf",
+   "apply": "https://tax8.teletalk.com.bd/"
+  },
+  "15669": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796800022073.pdf",
+   "apply": "https://tax8.teletalk.com.bd/"
+  },
+  "15666": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796799823933.pdf",
+   "apply": "https://tax8.teletalk.com.bd/"
   }
  }
 }
