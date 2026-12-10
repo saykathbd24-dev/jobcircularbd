@@ -687,7 +687,19 @@
   "teletalk | 414 | 15666",
   "teletalk | 848 | 15664",
   "teletalk | 848 | 15665",
-  "teletalk | 382 | 15663"
+  "teletalk | 382 | 15663",
+  "teletalk | 436 | 15683",
+  "teletalk | 729 | 15678",
+  "teletalk | 729 | 15679",
+  "teletalk | 729 | 15681",
+  "teletalk | 729 | 15677",
+  "teletalk | 729 | 15682",
+  "teletalk | 729 | 15680",
+  "teletalk | 1034 | 15673",
+  "teletalk | 1034 | 15674",
+  "teletalk | 1034 | 15675",
+  "teletalk | 1034 | 15676",
+  "teletalk | 1034 | 15672"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -699,12 +711,12 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/AOHLWLYG4RDJDF5OBHKV"
  ],
  "_daily": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "counts": {
-   "Live Jobs": 379,
-   "Posted Today": 15,
-   "Deadline Today": 4,
-   "Expires in 3 days": 66
+   "Live Jobs": 392,
+   "Posted Today": 17,
+   "Deadline Today": 62,
+   "Expires in 3 days": 62
   }
  },
  "_teletalk_links": {
@@ -1451,6 +1463,30 @@
   "15666": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796799823933.pdf",
    "apply": "https://tax8.teletalk.com.bd/"
+  },
+  "15683": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796886577495.pdf",
+   "apply": "http://dckc.teletalk.com.bd/dckc_2024_2026/"
+  },
+  "15673": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796873699277.pdf",
+   "apply": "https://dme.teletalk.com.bd/dme_2026/"
+  },
+  "15674": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796873764384.pdf",
+   "apply": "https://dme.teletalk.com.bd/dme_2026/"
+  },
+  "15675": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796873829686.pdf",
+   "apply": "https://dme.teletalk.com.bd/dme_2026/"
+  },
+  "15676": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796873888166.pdf",
+   "apply": "https://dme.teletalk.com.bd/dme_2026/"
+  },
+  "15672": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796873635056.pdf",
+   "apply": "https://dme.teletalk.com.bd/dme_2026/"
   }
  }
 }
