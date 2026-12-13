@@ -699,7 +699,12 @@
   "teletalk | 1034 | 15674",
   "teletalk | 1034 | 15675",
   "teletalk | 1034 | 15676",
-  "teletalk | 1034 | 15672"
+  "teletalk | 1034 | 15672",
+  "teletalk | 610 | 15688",
+  "teletalk | 610 | 15687",
+  "teletalk | 1190 | 15685",
+  "teletalk | 1190 | 15686",
+  "teletalk | 1189 | 15684"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -711,12 +716,12 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/AOHLWLYG4RDJDF5OBHKV"
  ],
  "_daily": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "counts": {
-   "Live Jobs": 330,
-   "Posted Today": 0,
-   "Deadline Today": 0,
-   "Expires in 3 days": 14
+   "Live Jobs": 335,
+   "Posted Today": 5,
+   "Deadline Today": 6,
+   "Expires in 3 days": 29
   }
  },
  "_teletalk_links": {
@@ -1487,6 +1492,14 @@
   "15672": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1796873635056.pdf",
    "apply": "https://dme.teletalk.com.bd/dme_2026/"
+  },
+  "15688": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797154409110.pdf",
+   "apply": "http://dcnoakhali.teletalk.com.bd/"
+  },
+  "15687": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797154305136.pdf",
+   "apply": "http://dcnoakhali.teletalk.com.bd/"
   }
  }
 }
