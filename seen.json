@@ -791,7 +791,29 @@
   "teletalk | 339 | 15704",
   "teletalk | 339 | 15707",
   "teletalk | 339 | 15706",
-  "teletalk | 339 | 15703"
+  "teletalk | 339 | 15703",
+  "teletalk | 951 | 15781",
+  "teletalk | 951 | 15783",
+  "teletalk | 951 | 15787",
+  "teletalk | 951 | 15788",
+  "teletalk | 951 | 15792",
+  "teletalk | 951 | 15795",
+  "teletalk | 951 | 15796",
+  "teletalk | 951 | 15793",
+  "teletalk | 951 | 15782",
+  "teletalk | 951 | 15784",
+  "teletalk | 951 | 15785",
+  "teletalk | 951 | 15790",
+  "teletalk | 951 | 15797",
+  "teletalk | 951 | 15794",
+  "teletalk | 951 | 15791",
+  "teletalk | 951 | 15786",
+  "teletalk | 951 | 15789",
+  "teletalk | 1192 | 15780",
+  "teletalk | 1192 | 15779",
+  "teletalk | 799 | 15776",
+  "teletalk | 799 | 15778",
+  "teletalk | 799 | 15777"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -1691,6 +1713,14 @@
   "15737": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797238007482.pdf",
    "apply": "https://digraj.teletalk.com.bd/digraj2026/"
+  },
+  "15780": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797324359731.pdf",
+   "apply": "https://spmanikganj.teletalk.com.bd/"
+  },
+  "15779": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797324275461.pdf",
+   "apply": "https://spmanikganj.teletalk.com.bd/"
   }
  }
 }
