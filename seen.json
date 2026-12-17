@@ -834,7 +834,20 @@
   "teletalk | 584 | 15810",
   "teletalk | 584 | 15815",
   "teletalk | 584 | 15798",
-  "teletalk | 584 | 15802"
+  "teletalk | 584 | 15802",
+  "teletalk | 544 | 15831",
+  "teletalk | 544 | 15830",
+  "teletalk | 480 | 15828",
+  "teletalk | 480 | 15829",
+  "teletalk | 928 | 15819",
+  "teletalk | 928 | 15821",
+  "teletalk | 928 | 15827",
+  "teletalk | 928 | 15824",
+  "teletalk | 928 | 15826",
+  "teletalk | 928 | 15820",
+  "teletalk | 928 | 15822",
+  "teletalk | 928 | 15825",
+  "teletalk | 928 | 15823"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -1826,6 +1839,42 @@
   "15802": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797480997447.pdf",
    "apply": "https://gsb.teletalk.com.bd/"
+  },
+  "15819": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797482990420.pdf",
+   "apply": "http://csjashore.teletalk.com.bd/"
+  },
+  "15821": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483127654.pdf",
+   "apply": "http://csjashore.teletalk.com.bd/"
+  },
+  "15827": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483682243.pdf",
+   "apply": "http://csjashore.teletalk.com.bd/"
+  },
+  "15824": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483312479.pdf",
+   "apply": "http://csjashore.teletalk.com.bd/"
+  },
+  "15826": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483597587.pdf",
+   "apply": "http://csjashore.teletalk.com.bd/"
+  },
+  "15820": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483064652.pdf",
+   "apply": "http://csjashore.teletalk.com.bd/"
+  },
+  "15822": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483187294.pdf",
+   "apply": "http://csjashore.teletalk.com.bd/"
+  },
+  "15825": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483408580.pdf",
+   "apply": "http://csjashore.teletalk.com.bd/"
+  },
+  "15823": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483250406.pdf",
+   "apply": "http://csjashore.teletalk.com.bd/"
   }
  }
 }
