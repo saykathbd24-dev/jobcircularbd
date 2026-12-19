@@ -859,12 +859,12 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/AOHLWLYG4RDJDF5OBHKV"
  ],
  "_daily": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "counts": {
    "Live Jobs": 437,
    "Posted Today": 0,
-   "Deadline Today": 0,
-   "Expires in 3 days": 41
+   "Deadline Today": 14,
+   "Expires in 3 days": 64
   }
  },
  "_teletalk_links": {
