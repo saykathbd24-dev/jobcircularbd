@@ -847,7 +847,17 @@
   "teletalk | 928 | 15820",
   "teletalk | 928 | 15822",
   "teletalk | 928 | 15825",
-  "teletalk | 928 | 15823"
+  "teletalk | 928 | 15823",
+  "teletalk | 1194 | 15833",
+  "teletalk | 1194 | 15840",
+  "teletalk | 1194 | 15839",
+  "teletalk | 1194 | 15834",
+  "teletalk | 1194 | 15841",
+  "teletalk | 1194 | 15837",
+  "teletalk | 1194 | 15836",
+  "teletalk | 1194 | 15838",
+  "teletalk | 1194 | 15835",
+  "teletalk | 646 | 15832"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -859,12 +869,12 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/AOHLWLYG4RDJDF5OBHKV"
  ],
  "_daily": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "counts": {
-   "Live Jobs": 437,
-   "Posted Today": 0,
-   "Deadline Today": 14,
-   "Expires in 3 days": 64
+   "Live Jobs": 427,
+   "Posted Today": 4,
+   "Deadline Today": 27,
+   "Expires in 3 days": 56
   }
  },
  "_teletalk_links": {
@@ -1875,6 +1885,10 @@
   "15823": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797483250406.pdf",
    "apply": "http://csjashore.teletalk.com.bd/"
+  },
+  "15832": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1797747655600.pdf",
+   "apply": "https://dcmagura.teletalk.com.bd/"
   }
  }
 }
