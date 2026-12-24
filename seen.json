@@ -904,12 +904,12 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/IWVNFLBQVGOOU5AYPXKW"
  ],
  "_daily": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "counts": {
-   "Live Jobs": 405,
-   "Posted Today": 0,
-   "Deadline Today": 24,
-   "Expires in 3 days": 105
+   "Live Jobs": 388,
+   "Posted Today": 7,
+   "Deadline Today": 73,
+   "Expires in 3 days": 81
   }
  },
  "_teletalk_links": {
