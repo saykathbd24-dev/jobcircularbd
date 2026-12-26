@@ -905,12 +905,12 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/POLRHNUX5RENZF6VGCUC"
  ],
  "_daily": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "counts": {
-   "Live Jobs": 315,
+   "Live Jobs": 307,
    "Posted Today": 0,
-   "Deadline Today": 8,
-   "Expires in 3 days": 8
+   "Deadline Today": 0,
+   "Expires in 3 days": 2
   }
  },
  "_teletalk_links": {
