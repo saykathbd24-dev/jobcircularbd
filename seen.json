@@ -889,7 +889,17 @@
   "teletalk | 1195 | 15871",
   "teletalk | 1195 | 15869",
   "teletalk | 1195 | 15872",
-  "teletalk | 1195 | 15870"
+  "teletalk | 1195 | 15870",
+  "teletalk | 772 | 15877",
+  "teletalk | 772 | 15878",
+  "teletalk | 772 | 15880",
+  "teletalk | 772 | 15881",
+  "teletalk | 772 | 15882",
+  "teletalk | 772 | 15883",
+  "teletalk | 772 | 15879",
+  "teletalk | 1047 | 15875",
+  "teletalk | 1047 | 15876",
+  "teletalk | 1047 | 15874"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -1941,6 +1951,18 @@
   "15865": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798003482582.pdf",
    "apply": "https://dcsylhet.teletalk.com.bd/"
+  },
+  "15875": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798351106985.pdf",
+   "apply": "http://zpjph.teletalk.com.bd/"
+  },
+  "15876": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798351189647.pdf",
+   "apply": "http://zpjph.teletalk.com.bd/"
+  },
+  "15874": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798351011768.pdf",
+   "apply": "http://zpjph.teletalk.com.bd/"
   }
  }
 }
