@@ -899,7 +899,9 @@
   "teletalk | 772 | 15879",
   "teletalk | 1047 | 15875",
   "teletalk | 1047 | 15876",
-  "teletalk | 1047 | 15874"
+  "teletalk | 1047 | 15874",
+  "teletalk | 277 | 15884",
+  "teletalk | 277 | 15885"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -915,12 +917,12 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/POLRHNUX5RENZF6VGCUC"
  ],
  "_daily": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "counts": {
-   "Live Jobs": 307,
-   "Posted Today": 0,
-   "Deadline Today": 0,
-   "Expires in 3 days": 2
+   "Live Jobs": 314,
+   "Posted Today": 7,
+   "Deadline Today": 2,
+   "Expires in 3 days": 77
   }
  },
  "_teletalk_links": {
