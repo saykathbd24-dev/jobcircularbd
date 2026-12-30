@@ -930,11 +930,11 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/MNLUYAJK0H6EYOIC2KGV"
  ],
  "_daily": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "counts": {
-   "Live Jobs": 314,
-   "Posted Today": 2,
-   "Deadline Today": 0,
+   "Live Jobs": 325,
+   "Posted Today": 11,
+   "Deadline Today": 75,
    "Expires in 3 days": 123
   }
  },
