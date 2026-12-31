@@ -912,7 +912,11 @@
   "teletalk | 635 | 15889",
   "teletalk | 635 | 15890",
   "teletalk | 635 | 15888",
-  "teletalk | 635 | 15886"
+  "teletalk | 635 | 15886",
+  "teletalk | 966 | 15904",
+  "teletalk | 882 | 15898",
+  "teletalk | 882 | 15897",
+  "teletalk | 882 | 15899"
  ],
  "Bangladesh Army": [
   "army-circular | 98TH BMA LONG COURSE | 2026-07-29",
@@ -2022,6 +2026,22 @@
   "15886": {
    "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798523712804.pdf",
    "apply": "https://dscc.teletalk.com.bd/"
+  },
+  "15904": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798683336761.pdf",
+   "apply": "http://csmun.teletalk.com.bd/"
+  },
+  "15898": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798682807695.pdf",
+   "apply": "https://parjatan.teletalk.com.bd/"
+  },
+  "15897": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798682738896.pdf",
+   "apply": "https://parjatan.teletalk.com.bd/"
+  },
+  "15899": {
+   "pdf": "https://alljobs.teletalk.com.bd/media/public/uploads/governments/jobs/advertisement-1798682872192.pdf",
+   "apply": "https://parjatan.teletalk.com.bd/"
   }
  }
 }
