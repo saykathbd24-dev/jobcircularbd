@@ -949,12 +949,12 @@
   "army-news | https://join.army.mil.bd/home/page/news-view/QT7TY1URNCBZMXOKZMDK"
  ],
  "_daily": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "counts": {
-   "Live Jobs": 263,
-   "Posted Today": 13,
-   "Deadline Today": 48,
-   "Expires in 3 days": 49
+   "Live Jobs": 215,
+   "Posted Today": 0,
+   "Deadline Today": 0,
+   "Expires in 3 days": 1
   }
  },
  "_teletalk_links": {
